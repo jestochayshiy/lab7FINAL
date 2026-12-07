@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Главная страница digital-агентства ORA по учебному макету SEO.fig: принципы работы, реклама, портфолио, клиенты и контакты.">
+  <meta name="theme-color" content="#393a56">
+  <title>Digital агентство ORA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="page.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="ORA Digital Agency — главная">
+      <img src="assets/logo.svg" alt="" width="171" height="48">
+    </a>
+    <nav class="desktop-nav" aria-label="Основное меню">
+      <a href="#top" aria-current="page">Главная</a>
+      <a href="#about">О нас</a>
+      <a href="#google">Google Adwords</a>
+      <a href="#smm">SMM</a>
+      <a href="#seo">SEO</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="top-actions">
+      <a class="outline-button" href="#contacts">Свяжитесь с нами</a>
+      <details class="language">
+        <summary aria-label="Языки страницы">LV</summary>
+        <p>В переданном макете для этой страницы есть русский текст.</p>
+      </details>
+    </div>
+    <details class="mobile-menu">
+      <summary aria-label="Основное меню"><span aria-hidden="true"></span></summary>
+      <nav aria-label="Мобильное меню">
+        <a href="#top">Главная</a>
+        <a href="#about">О нас</a>
+        <a href="#google">Google Adwords</a>
+        <a href="#smm">SMM</a>
+        <a href="#seo">SEO</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </details>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="hero-lead">Мы помогаем малому бизнесу стартовать и меняться</p>
+          <h1 id="page-title">Digital агентство ORA</h1>
+          <p class="hero-description">Объединяем ваш отраслевой опыт и нашу digital-экспертизу для достижения результатов.</p>
+        </div>
+
+        <form class="contact-form hero-form" method="post" aria-labelledby="hero-form-title">
+          <h2 id="hero-form-title">Свяжитесь с нами</h2>
+          <label><span class="visually-hidden">Email</span><input name="email" type="email" autocomplete="email" placeholder="Email" required></label>
+          <label><span class="visually-hidden">Имя</span><input name="name" type="text" autocomplete="name" placeholder="Имя" required></label>
+          <label><span class="visually-hidden">Телефон</span><input name="phone" type="tel" autocomplete="tel" placeholder="Телефон с кодом страны"></label>
+          <label><span class="visually-hidden">Ваше сообщение</span><textarea name="message" placeholder="Ваше сообщение" rows="3" required></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="button button-white draft-button" disabled>Предпросмотр <span aria-hidden="true">→</span></button>
+            <label class="consent"><input type="checkbox" required><span>Понимаю, что данные останутся в этом окне.</span></label>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="about" class="about section-space" aria-labelledby="about-title">
+      <div class="wrap pair">
+        <div class="about-art"><img src="assets/about.png" alt="" width="680" height="624"></div>
+        <div class="about-copy">
+          <h2 id="about-title">Наши принципы взаимоотношений с клиентами</h2>
+          <p>Мы уверены, что главное в партнёрских взаимоотношениях — доверие и результат. Мы оцениваем его по тому, насколько приблизились к поставленным целям.</p>
+          <aside class="about-callout" aria-label="Принципы работы">Работа с показателями эффективности, определение точек роста и выбор приоритетных направлений — основа нашей стратегии.</aside>
+          <p>В отчёте показываем, какие каналы сработали и какие результаты дали. Если текущая стратегия уже отвечает задачам бизнеса, скажем об этом прямо.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-space" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 id="services-title">Мы не будем рисовать несбыточные прогнозы и использовать «мёртвые» каналы, потому что отчитываемся перед клиентом за итоговые показатели.</h2>
+        <div class="pair service-grid">
+          <article class="service" id="google">
+            <div class="service-logos"><img src="assets/google-ads.svg" alt="" width="64" height="58"></div>
+            <h3>Реклама в Google</h3>
+            <p>Разрабатываем стратегии таргетированной и контекстной рекламы в Google. Помогаем малому бизнесу показать объявления людям, которые ищут его продукты и услуги.</p>
+            <details class="service-details">
+              <summary class="button">Подробнее об услуге <span aria-hidden="true">→</span></summary>
+              <p>Подбираем поисковые запросы, готовим объявления и проверяем, какие переходы приводят к целевым действиям.</p>
+            </details>
+          </article>
+          <article class="service" id="smm">
+            <div class="service-logos"><img src="assets/facebook.svg" alt="" width="58" height="58"><img src="assets/instagram.svg" alt="" width="58" height="58"></div>
+            <h3>Реклама в Facebook, Instagram</h3>
+            <p>Помогаем бизнесу рассказать о себе в соцсетях. Подбираем аудитории и объявления, а затем сравниваем результаты кампаний.</p>
+            <details class="service-details">
+              <summary class="button">Подробнее об услуге <span aria-hidden="true">→</span></summary>
+              <p>Определяем аудитории и цели, тестируем форматы и отслеживаем действия пользователей после переходов.</p>
+            </details>
+          </article>
+        </div>
+        <details id="seo" class="seo-details">
+          <summary>SEO и поисковая оптимизация</summary>
+          <p>Проверяем индексацию, структуру сайта и содержание страниц, чтобы определить, какие изменения помогут пользователям находить нужную информацию.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="work" class="work section-space" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-heading">
+          <h2 id="work-title">Наши последние работы</h2>
+          <p>От задачи к результату</p>
+        </header>
+        <section class="gallery-window" aria-label="Галерея работ" tabindex="0">
+          <ul class="gallery" id="gallery">
+            <li><img src="assets/work-1.webp" alt="Монитор и настольная лампа на рабочем столе" width="320" height="320"></li>
+            <li><img src="assets/work-2.webp" alt="Команда за рабочим столом" width="320" height="320"></li>
+            <li><img src="assets/work-3.webp" alt="Ноутбук с открытым фоторедактором на рабочем столе" width="320" height="320"></li>
+            <li><img src="assets/work-4.webp" alt="Ноутбук и рабочие материалы сверху" width="320" height="320"></li>
+          </ul>
+        </section>
+        <div class="gallery-controls" hidden>
+          <button type="button" class="gallery-arrow" data-step="-1" aria-controls="gallery" aria-label="Предыдущее фото">‹</button>
+          <div class="gallery-dots" role="group" aria-label="Выбрать первое фото галереи">
+            <button type="button" data-position="0" aria-label="Фото 1" aria-pressed="true"></button>
+            <button type="button" data-position="1" aria-label="Фото 2" aria-pressed="false"></button>
+            <button type="button" data-position="2" aria-label="Фото 3" aria-pressed="false"></button>
+            <button type="button" data-position="3" aria-label="Фото 4" aria-pressed="false"></button>
+          </div>
+          <button type="button" class="gallery-arrow" data-step="1" aria-controls="gallery" aria-label="Следующее фото">›</button>
+          <p id="gallery-status" class="visually-hidden" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="clients section-space" aria-labelledby="clients-title">
+      <div class="wrap">
+        <header class="section-heading"><h2 id="clients-title">Клиенты, которые нам доверяют</h2></header>
+        <ul class="client-grid" aria-label="Логотипы из макета">
+          <li><img src="assets/client-01.png" alt="Airtable"></li>
+          <li><img src="assets/client-02.png" alt="Crunchbase"></li>
+          <li><img src="assets/client-03.png" alt="Hopwork"></li>
+          <li><img src="assets/client-04.png" alt="Amazon"></li>
+          <li><img src="assets/client-05.png" alt="Outreach"></li>
+          <li><img src="assets/client-06.png" alt="Salesforce"></li>
+          <li><img src="assets/client-07.png" alt="Contentsquare"></li>
+          <li><img src="assets/client-08.png" alt="HubSpot"></li>
+          <li><img src="assets/client-09.png" alt="Zendesk"></li>
+          <li><img src="assets/client-10.png" alt="Airbnb"></li>
+        </ul>
+        <aside class="callout pair" aria-label="Связаться с агентством">
+          <div>
+            <h2>Хотите, чтобы мы поучаствовали в развитии вашего проекта?</h2>
+            <p><a href="#contacts">Перейти к контактам</a></p>
+          </div>
+          <p class="callout-number">+371 0000 0000</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="contacts section-space">
+    <div class="wrap pair contact-grid">
+      <div class="contact-info">
+        <a class="brand footer-brand" href="#top" aria-label="ORA Digital Agency — к началу"><img src="assets/logo.svg" alt="" width="238" height="67"></a>
+        <dl>
+          <div><dt>Телефон</dt><dd class="contact-example">+001 987-654-3210</dd></div>
+          <div><dt>Email</dt><dd class="contact-example">info@example.com</dd></div>
+          <div><dt>Адрес</dt><dd>123/B, Route 66, Downtown, Washington, DC 20004, US</dd></div>
+        </dl>
+        <figure class="map"><img src="assets/map.webp" alt="Фрагмент карты Риги из учебного макета" width="1200" height="858"><figcaption>Карта и контакты приведены как иллюстрации из макета.</figcaption></figure>
+      </div>
+      <form class="contact-form footer-form" method="post" aria-labelledby="footer-form-title">
+        <div><h2 id="footer-form-title">Есть вопросы?</h2><p>Свяжитесь с нами</p></div>
+        <label><span class="visually-hidden">Имя</span><input name="name" type="text" autocomplete="name" placeholder="Имя" required></label>
+        <label><span class="visually-hidden">Email</span><input name="email" type="email" autocomplete="email" placeholder="Email" required></label>
+        <label><span class="visually-hidden">Телефон</span><input name="phone" type="tel" autocomplete="tel" placeholder="Телефон с кодом страны"></label>
+        <label><span class="visually-hidden">Ваше сообщение</span><textarea name="message" placeholder="Ваше сообщение" rows="3" required></textarea></label>
+        <div class="form-actions">
+          <button type="submit" class="button button-white draft-button" disabled>Предпросмотр <span aria-hidden="true">→</span></button>
+          <label class="consent"><input type="checkbox" required><span>Понимаю, что данные останутся в этом окне.</span></label>
+        </div>
+      </form>
+    </div>
+    <div class="wrap footer-end"><small>SIA OL · Учебная вёрстка по макету</small><a href="#top">К началу ↑</a></div>
+  </footer>
+
+  <dialog id="draft-dialog" aria-labelledby="draft-title">
+    <h2 id="draft-title">Черновик заявки</h2>
+    <p>Данные показаны только здесь. Сайт их не отправляет.</p>
+    <pre id="draft-text"></pre>
+    <form method="dialog"><button type="submit" class="button">Закрыть</button></form>
+  </dialog>
+</body>
+</html>

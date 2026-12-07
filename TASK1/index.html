@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Полевой путеводитель для первого горного похода: что взять, как спланировать маршрут и следить за погодой. Две видеозарисовки и панорама Доломитовых Альп.">
+  <meta name="keywords" content="горный поход, поход для начинающих, как подготовиться к походу, снаряжение для похода, Доломитовые Альпы">
+  <meta name="theme-color" content="#192d24">
+  <title>Выше линии леса — полевой путеводитель</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="player.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#top" aria-label="Линия леса — начало страницы">
+        <img src="assets/favicon.svg" alt="" width="40" height="40">
+        <span>ЛИНИЯ<span class="brand-break">ЛЕСА</span></span>
+      </a>
+      <nav aria-label="Основная навигация">
+        <a href="#films">Видео</a>
+        <a href="#kit">Подготовка</a>
+        <a href="#notes">Заметки</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section id="films" class="films" aria-labelledby="page-title">
+      <div class="intro">
+        <div>
+          <p class="kicker"><span></span> Полевой путеводитель</p>
+          <h1 id="page-title">Выше линии леса</h1>
+        </div>
+        <p class="intro-copy">Два взгляда на горы и короткий план подготовки к своему первому выходу на тропу.</p>
+      </div>
+
+      <div class="film-grid">
+        <figure class="film">
+          <div class="film-screen">
+            <video controls playsinline preload="metadata" poster="assets/ridge.jpg" width="1280" height="720" aria-labelledby="ridge-title" aria-describedby="ridge-description">
+              <source src="assets/ridge.mp4" type="video/mp4">
+              Ваш браузер не воспроизводит видео. <a href="assets/ridge.mp4">Открыть MP4</a>.
+            </video>
+            <button type="button" class="film-play" aria-label="Воспроизвести «Облака над Гран-Сассо»" hidden>
+              <span class="play-disc" aria-hidden="true"><span class="fa-icon fa-play"></span></span>
+            </button>
+          </div>
+          <figcaption class="film-caption">
+            <div>
+              <p class="film-type">Таймлапс · Апеннины</p>
+              <h2 id="ridge-title">Облака над Гран-Сассо</h2>
+              <p class="visually-hidden" id="ridge-description">Облака быстро движутся над горным хребтом. Речи в ролике нет.</p>
+            </div>
+            <time class="film-time" datetime="PT12S">0:12</time>
+          </figcaption>
+        </figure>
+
+        <figure class="film">
+          <div class="film-screen">
+            <video controls playsinline preload="metadata" poster="assets/lake.jpg" width="1280" height="720" aria-labelledby="lake-title" aria-describedby="lake-description">
+              <source src="assets/lake.mp4" type="video/mp4">
+              Ваш браузер не воспроизводит видео. <a href="assets/lake.mp4">Открыть MP4</a>.
+            </video>
+            <button type="button" class="film-play" aria-label="Воспроизвести «Озеро среди Альп»" hidden>
+              <span class="play-disc" aria-hidden="true"><span class="fa-icon fa-play"></span></span>
+            </button>
+          </div>
+          <figcaption class="film-caption">
+            <div>
+              <p class="film-type">Съёмка с дрона · Альпы</p>
+              <h2 id="lake-title">Озеро среди Альп</h2>
+              <p class="visually-hidden" id="lake-description">Камера показывает горное озеро и склоны с высоты. Речи в ролике нет.</p>
+            </div>
+            <time class="film-time" datetime="PT14S">0:14</time>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="kit" class="kit" aria-labelledby="kit-title">
+      <div class="section-heading">
+        <h2 id="kit-title">Перед выходом</h2>
+        <p>Четыре пункта для первого похода</p>
+      </div>
+      <div class="kit-grid">
+        <article class="kit-card">
+          <span class="card-icon" aria-hidden="true"><span class="fa-icon fa-map"></span></span>
+          <h3>Маршрут</h3>
+          <p>Скачайте офлайн-карту, оцените набор высоты и запланируйте время возвращения.</p>
+        </article>
+        <article class="kit-card">
+          <span class="card-icon" aria-hidden="true"><span class="fa-icon fa-weather"></span></span>
+          <h3>Погода</h3>
+          <p>Посмотрите прогноз для высоты маршрута. Возьмите слой от ветра и дождя.</p>
+        </article>
+        <article class="kit-card">
+          <span class="card-icon" aria-hidden="true"><span class="fa-icon fa-hiking"></span></span>
+          <h3>Снаряжение</h3>
+          <p>Проверьте обувь. Положите в рюкзак воду, перекус, аптечку и фонарь.</p>
+        </article>
+        <article class="kit-card">
+          <span class="card-icon" aria-hidden="true"><span class="fa-icon fa-leaf"></span></span>
+          <h3>След на тропе</h3>
+          <p>Оставайтесь на размеченных тропах и уносите всё, что принесли с собой.</p>
+        </article>
+      </div>
+    </section>
+
+    <figure class="panorama">
+      <img src="assets/dolomites.jpg" alt="Скалистые вершины Доломитовых Альп над широкой зелёной долиной" width="1920" height="1080">
+      <figcaption><span class="fa-icon fa-mountain" aria-hidden="true"></span> Доломитовые Альпы, Италия</figcaption>
+    </figure>
+
+    <section id="notes" class="notes" aria-labelledby="notes-title">
+      <div>
+        <p class="kicker"><span></span> Полевые заметки</p>
+        <h2 id="notes-title">Начните с короткой тропы</h2>
+      </div>
+      <div class="notes-copy">
+        <p>Для первого выхода выберите размеченный маршрут на несколько часов. Сверьте расстояние и перепад высот, а время на обратную дорогу отсчитайте с запасом на остановки.</p>
+        <p>Сообщите близким, куда вы идёте и когда планируете вернуться. На тропе сверяйтесь с картой на развилках. Если погода ухудшается или темп падает, развернитесь, пока хватает времени и сил на спуск.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Линия леса · Полевой путеводитель</span>
+      <div class="footer-links">
+        <a href="https://coolors.co/192d24-f2f0e5-d9e3a8-45584a-ffffff">Палитра Coolors ↗</a>
+        <a href="#top">К началу ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
