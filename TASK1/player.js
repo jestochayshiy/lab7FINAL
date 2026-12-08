@@ -11,7 +11,6 @@ for (const screen of document.querySelectorAll('.film-screen')) {
     playButton.hidden = true;
     if (shouldMoveFocus) video.focus();
     video.play().catch(() => {
-      // Native controls stay available if playback cannot start.
-    });
+      });
   });
 }
